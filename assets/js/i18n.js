@@ -1,6 +1,12 @@
 /* Translations PL / EN */
 window.I18N = {
   pl: {
+    "nav.story": "Historia",
+    "hero.scroll": "scroll",
+    "why.cta.t": "Przekonaj się na żywo",
+    "why.cta.b": "Umów demo",
+    "offer.title": "Jeden system. Dwa światy.",
+    "offer.sub": "InterClinic® skaluje się od gabinetu po wielooddziałowy szpital.",
     "meta.title": "Infomed Software — InterClinic® | Oprogramowanie dla przychodni i szpitali",
     "meta.desc": "InterClinic® — nowoczesne oprogramowanie medyczne dla przychodni i szpitali. Elektroniczna dokumentacja medyczna, rejestracja, rozliczenia z NFZ i integracje.",
 
@@ -9,15 +15,15 @@ window.I18N = {
 
     "nav.offer": "Oferta",
     "nav.why": "Dlaczego my",
-    "nav.partners": "Klienci i Partnerzy",
+    "nav.partners": "Ekosystem",
     "nav.news": "Aktualności",
     "nav.contact": "Kontakt",
-    "nav.cta": "Umów prezentację",
+    "nav.cta": "Umów demo",
 
-    "hero.badge": "Od 2007 roku informatyzujemy medycynę",
-    "hero.title1": "Nowoczesny system dla",
-    "hero.title2": "przychodni i szpitali",
-    "hero.lead": "InterClinic® to najlepsza elektroniczna dokumentacja medyczna w Polsce. Rejestracja, rozliczenia, dokumentacja i integracje — w jednym, spójnym systemie.",
+    "hero.badge": "Infomed Software · InterClinic® · od 2007",
+    "hero.title1": "Medycyna działa",
+    "hero.title2": "bez chaosu.",
+    "hero.lead": "InterClinic® — system, który porządkuje pracę przychodni i szpitali. Rejestracja, dokumentacja, rozliczenia NFZ i integracje w jednym miejscu.",
     "hero.cta1": "Umów bezpłatną prezentację",
     "hero.cta2": "Poznaj system",
     "hero.stat1": "lat na rynku",
@@ -36,7 +42,7 @@ window.I18N = {
     "ui.esign": "e-Podpis dokumentów",
     "ui.ezla": "eZLA · e-Recepta",
 
-    "trust.label": "Zaufali nam",
+    "trust.label": "Zaufali nam i współpracują z nami",
 
     "story.1.t": "Papierowy chaos",
     "story.1.d": "Sterty formularzy, kartoteki, karteczki i dzwoniący telefon. Tak wygląda dzień bez systemu.",
@@ -59,7 +65,7 @@ window.I18N = {
     "why.f4.d": "Jesteśmy w stanie uruchomić Twoją placówkę nawet w kilka dni.",
 
     "offer.c.tag": "Dla przychodni",
-    "offer.c.title": "InterClinic — oprogramowanie dla przychodni",
+    "offer.c.title": "Przychodnia pod pełną kontrolą",
     "offer.c.lead": "Niech Twoja przychodnia działa sprawnie, a Ty miej wszystko pod kontrolą.",
     "offer.c.ui1": "Rejestracja WWW",
     "offer.c.ui2": "Cennik",
@@ -72,7 +78,7 @@ window.I18N = {
     "offer.c.i3.d": "Szybkie wypełnianie dokumentacji, e-recepty, zwolnienia i estetyczny wydruk karty badania. Cała dokumentacja podpisywana elektronicznie.",
 
     "offer.h.tag": "Dla szpitali",
-    "offer.h.title": "InterClinic — oprogramowanie dla szpitali",
+    "offer.h.title": "Szpital, który oddycha danymi",
     "offer.h.lead": "Wydajne rozwiązanie w szpitalu niezależnie od jego wielkości.",
     "offer.h.ui1": "Obchód przy łóżku",
     "offer.h.ui2": "Oddziały",
@@ -108,17 +114,17 @@ window.I18N = {
     "news.3.t": "eZLA oraz znanylekarz.pl i Meedy.pl",
     "news.3.d": "Pełna integracja z systemem ZUS oraz kolejne wdrożenia integracji z portalami medycznymi.",
 
-    "cta.title": "Gotowy usprawnić swoją placówkę?",
-    "cta.sub": "Umów bezpłatną prezentację InterClinic i zobacz system w działaniu.",
+    "cta.title": "Zobacz InterClinic w działaniu.",
+    "cta.sub": "Bezpłatna prezentacja. Zero zobowiązań. Konkretne odpowiedzi.",
     "cta.btn": "Umów bezpłatną prezentację",
 
     "contact.eyebrow": "Kontakt",
-    "contact.title": "Porozmawiajmy o Twojej placówce",
+    "contact.title": "Porozmawiajmy",
     "contact.office": "Biuro",
     "contact.phone": "Telefon / Fax",
     "contact.email": "E-mail",
-    "contact.tech": "Dział techniczny:",
-    "contact.sales": "Dział sprzedaży:",
+    "contact.tech": "Dział techniczny",
+    "contact.sales": "Dział sprzedaży",
 
     "footer.about": "Od 2007 roku z sukcesem informatyzujemy polskie placówki medyczne — przychodnie i szpitale.",
     "footer.nav": "Nawigacja",
@@ -128,6 +134,12 @@ window.I18N = {
   },
 
   en: {
+    "nav.story": "Story",
+    "hero.scroll": "scroll",
+    "why.cta.t": "See it live",
+    "why.cta.b": "Book a demo",
+    "offer.title": "One system. Two worlds.",
+    "offer.sub": "InterClinic® scales from a single practice to a multi-ward hospital.",
     "meta.title": "Infomed Software — InterClinic® | Software for clinics and hospitals",
     "meta.desc": "InterClinic® — modern medical software for clinics and hospitals. Electronic medical records, scheduling, NFZ settlements and integrations.",
 
@@ -136,15 +148,15 @@ window.I18N = {
 
     "nav.offer": "Solution",
     "nav.why": "Why us",
-    "nav.partners": "Clients & Partners",
+    "nav.partners": "Ecosystem",
     "nav.news": "News",
     "nav.contact": "Contact",
     "nav.cta": "Book a demo",
 
-    "hero.badge": "Digitalising healthcare since 2007",
-    "hero.title1": "A modern system for",
-    "hero.title2": "clinics and hospitals",
-    "hero.lead": "InterClinic® is the leading electronic medical records platform in Poland. Scheduling, billing, documentation and integrations — in one coherent system.",
+    "hero.badge": "Infomed Software · InterClinic® · since 2007",
+    "hero.title1": "Healthcare runs",
+    "hero.title2": "without chaos.",
+    "hero.lead": "InterClinic® — the system that brings order to clinics and hospitals. Scheduling, records, NFZ billing and integrations in one place.",
     "hero.cta1": "Book a free demo",
     "hero.cta2": "Explore the system",
     "hero.stat1": "years on the market",
@@ -163,7 +175,7 @@ window.I18N = {
     "ui.esign": "e-Signed documents",
     "ui.ezla": "e-Sick leave · e-Prescription",
 
-    "trust.label": "Trusted by",
+    "trust.label": "Trusted by and integrated with",
 
     "story.1.t": "Paper chaos",
     "story.1.d": "Piles of forms, patient files, sticky notes and a ringing phone. That's a day without a system.",
@@ -186,7 +198,7 @@ window.I18N = {
     "why.f4.d": "We can get your facility up and running in just a few days.",
 
     "offer.c.tag": "For clinics",
-    "offer.c.title": "InterClinic — software for clinics",
+    "offer.c.title": "A clinic under full control",
     "offer.c.lead": "Let your clinic run smoothly while you keep everything under control.",
     "offer.c.ui1": "Online booking",
     "offer.c.ui2": "Price list",
@@ -199,7 +211,7 @@ window.I18N = {
     "offer.c.i3.d": "Fast documentation, e-prescriptions, sick leaves and a clean printout of the examination card. All documents are signed electronically.",
 
     "offer.h.tag": "For hospitals",
-    "offer.h.title": "InterClinic — software for hospitals",
+    "offer.h.title": "A hospital that breathes data",
     "offer.h.lead": "An efficient solution for hospitals of any size.",
     "offer.h.ui1": "Bedside rounds",
     "offer.h.ui2": "Departments",
@@ -235,17 +247,17 @@ window.I18N = {
     "news.3.t": "e-Sick leave, znanylekarz.pl and Meedy.pl",
     "news.3.d": "Full integration with the ZUS system and further integrations with medical portals.",
 
-    "cta.title": "Ready to streamline your facility?",
-    "cta.sub": "Book a free InterClinic demo and see the system in action.",
+    "cta.title": "See InterClinic in action.",
+    "cta.sub": "A free demo. Zero obligations. Concrete answers.",
     "cta.btn": "Book a free demo",
 
     "contact.eyebrow": "Contact",
-    "contact.title": "Let's talk about your facility",
+    "contact.title": "Let's talk",
     "contact.office": "Office",
     "contact.phone": "Phone / Fax",
     "contact.email": "E-mail",
-    "contact.tech": "Technical dept.:",
-    "contact.sales": "Sales dept.:",
+    "contact.tech": "Technical dept.",
+    "contact.sales": "Sales dept.",
 
     "footer.about": "Since 2007 we have been successfully digitalising Polish medical facilities — clinics and hospitals.",
     "footer.nav": "Navigation",

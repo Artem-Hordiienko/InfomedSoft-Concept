@@ -1,45 +1,48 @@
-# Infomed Software — InterClinic® (redesign)
+# Infomed Software — InterClinic® (premium redesign)
 
-Nowoczesny, responsywny redesign strony [infomed-software.pl](https://www.infomed-software.pl/)
-dla firmy Infomed Software Sp. z o.o. i systemu **InterClinic®** (oprogramowanie dla
-przychodni i szpitali).
+Kinowy, w pełni animowany redesign strony [infomed-software.pl](https://www.infomed-software.pl/)
+dla firmy Infomed Software Sp. z o.o. i systemu **InterClinic®** — ciemny motyw
+premium w klimacie medtech.
 
 ## Stack
 
 - Statyczny **HTML + CSS + JavaScript** (bez build-stepu)
-- **Three.js** + **GSAP ScrollTrigger** (vendorowane lokalnie w `assets/vendor/`)
-- Dwujęzyczność **PL / EN** (przełącznik w nagłówku, zapamiętywany w `localStorage`)
-- Font: Inter (Google Fonts)
-- W pełni responsywny (desktop / tablet / mobile)
+- **Three.js** (WebGL particles) + **GSAP ScrollTrigger** + **Lenis** (smooth scroll)
+  — vendorowane lokalnie w `assets/vendor/`
+- Dwujęzyczność **PL / EN** (przełącznik, `localStorage`)
+- Fonty: Inter + JetBrains Mono (Google Fonts)
+- Responsywny; pełny fallback dla `prefers-reduced-motion`
 
-## Kinowa animacja scrollowa (3 akty)
+## Doświadczenie (scroll choreography)
 
-Sekcja `#story` to przypięta (pinned) scena WebGL sterowana scrollem —
-~9000 cząsteczek morfuje między trzema aktami:
+1. **Preloader** — rysująca się linia EKG + licznik 0→100
+2. **Hero** — gigantyczna typografia z animacją liter, obrys „bez chaosu.",
+   pole cząsteczek reagujące na kursor, rysująca się linia EKG, magnetyczne CTA
+3. **Kinowa historia (3 akty)** — przypięta scena WebGL: ~9k cząsteczek morfuje
+   papierowy chaos → strumienie danych → czysty pulpit systemu
+4. **Marquee** — dwa pasy partnerów/modułów płynące w przeciwnych kierunkach,
+   przyspieszające przy scrollu
+5. **Dlaczego my** — przypięta sekcja z horyzontalnym scrollem kart
+6. **Oferta** — przychodnie / szpitale, paralaksa makiet UI, wielkie numery 01/02,
+   reveal przez clip-path
+7. **Statystyki** — ogromne liczniki + linia EKG rysowana scrollem
+8. **Ekosystem** — orbitujące pierścienie integracji wokół InterClinic®
+9. **News / CTA / Kontakt** — glow-cards, pulsujący orb, mapa w ciemnym motywie
 
-1. **Papierowy chaos** — rozrzucone kartki na biurku, ciepłe światło, drżenie kamery
-2. **Cyfrowa transformacja** — kartki rozpuszczają się w świecące strumienie danych (blue-teal)
-3. **Pełna kontrola** — cząsteczki układają się w czysty pulpit (sidebar, karty, kalendarz, lista pacjentów), spokojny odjazd kamery
-
-Dodatkowo: pole cząsteczek w hero (reaguje na kursor), animowane liczniki,
-paralaksa, tilt 3D na kartach. Przy `prefers-reduced-motion` animacje są
-wyłączane, a sekcja story pokazuje statyczną treść.
+Do tego: custom cursor, pasek postępu scrolla, chowający się header,
+magnetyczne przyciski, licznik statystyk, smooth scroll (Lenis).
 
 ## Struktura
 
 ```
-index.html            # cała strona (one-page)
+index.html
 assets/
-  css/styles.css      # system projektowy (medtech: granat + turkus)
-  js/i18n.js          # słownik tłumaczeń PL / EN
-  js/main.js          # przełącznik języka, menu mobilne, scroll-reveal
-  img/                # (miejsce na zasoby graficzne)
+  css/styles.css      # ciemny design system premium
+  js/app.js           # cała choreografia + i18n + interakcje
+  js/story.js         # kinowa scena WebGL (3 akty)
+  js/i18n.js          # słownik PL / EN
+  vendor/             # three.js, gsap, ScrollTrigger, lenis
 ```
-
-## Sekcje
-
-Hero · pasek zaufania · Dlaczego my · Oferta (przychodnie) · Oferta (szpitale) ·
-pasek statystyk · Klienci i Partnerzy · Aktualności · CTA · Kontakt (z mapą) · Stopka.
 
 ## Uruchomienie
 
@@ -53,5 +56,5 @@ python3 -m http.server 8000
 ## Uwagi
 
 - Treść i dane kontaktowe pochodzą z obecnej strony infomed-software.pl.
-- Grafiki produktowe są odwzorowane jako stylizowane makiety UI (placeholder) —
-  docelowo można podmienić na realne zrzuty ekranu z systemu InterClinic.
+- Makiety UI to stylizowane placeholdery — można podmienić na realne zrzuty
+  ekranu systemu InterClinic.
