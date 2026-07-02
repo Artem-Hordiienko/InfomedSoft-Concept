@@ -38,6 +38,14 @@ window.I18N = {
 
     "trust.label": "Zaufali nam",
 
+    "story.1.t": "Papierowy chaos",
+    "story.1.d": "Sterty formularzy, kartoteki, karteczki i dzwoniący telefon. Tak wygląda dzień bez systemu.",
+    "story.2.t": "Cyfrowa transformacja",
+    "story.2.d": "Dokumenty zamieniają się w strumienie danych. InterClinic porządkuje każdą informację.",
+    "story.3.t": "Pełna kontrola",
+    "story.3.d": "Przejrzysty pulpit: kalendarz, pacjenci, rozliczenia. Wszystko w jednym miejscu — spokojnie i na czas.",
+    "story.hint": "Przewiń, aby zobaczyć transformację",
+
     "why.eyebrow": "Dlaczego InterClinic",
     "why.title": "Wszystko, czego potrzebuje nowoczesna placówka",
     "why.sub": "Sprawdzone rozwiązanie, które realnie usprawnia pracę zespołu medycznego i administracji.",
@@ -156,6 +164,14 @@ window.I18N = {
     "ui.ezla": "e-Sick leave · e-Prescription",
 
     "trust.label": "Trusted by",
+
+    "story.1.t": "Paper chaos",
+    "story.1.d": "Piles of forms, patient files, sticky notes and a ringing phone. That's a day without a system.",
+    "story.2.t": "Digital transformation",
+    "story.2.d": "Documents dissolve into data streams. InterClinic puts every piece of information in order.",
+    "story.3.t": "Full control",
+    "story.3.d": "A clear dashboard: calendar, patients, billing. Everything in one place — calm and on time.",
+    "story.hint": "Scroll to see the transformation",
 
     "why.eyebrow": "Why InterClinic",
     "why.title": "Everything a modern facility needs",

@@ -133,7 +133,7 @@ h1, h2, h3, h4 { color: var(--ink-900); line-height: 1.15; font-weight: 800; let
 .nav-links { display: flex; align-items: center; gap: 8px; }
 .nav-links a {
   padding: 10px 16px; border-radius: 999px; font-weight: 600; font-size: 15.5px; color: var(--ink-700);
-  transition: background .15s, color .15s;
+  transition: background .15s, color .15s; white-space: nowrap;
 }
 .nav-links a:hover { background: var(--bg-tint); color: var(--brand-700); }
 
@@ -218,6 +218,67 @@ h1, h2, h3, h4 { color: var(--ink-900); line-height: 1.15; font-weight: 800; let
 .floating.f2 { bottom: -20px; right: -18px; animation: float 6s ease-in-out infinite .8s; }
 .floating.f2 .fi { background: var(--brand-500); }
 @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+
+.hero-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.hero .container { z-index: 1; }
+
+/* Cinematic scroll story ---------------------------------------------------- */
+.story { position: relative; background: #060f1c; }
+.story-stage {
+  position: relative; height: 100vh; overflow: hidden;
+  display: flex; align-items: flex-end;
+}
+.story-glow { position: absolute; inset: 0; --glow-a: 1; }
+.story-glow::before {
+  /* cool layer (act 2–3) */
+  content: ""; position: absolute; inset: 0;
+  background:
+    radial-gradient(55% 55% at 70% 30%, rgba(18,182,189,.22), transparent 65%),
+    radial-gradient(45% 45% at 25% 75%, rgba(30,136,229,.18), transparent 65%);
+}
+.story-glow::after {
+  /* warm layer (act 1), fades out via --glow-a */
+  content: ""; position: absolute; inset: 0; opacity: var(--glow-a);
+  background:
+    radial-gradient(60% 50% at 40% 70%, rgba(232,164,74,.20), transparent 60%),
+    radial-gradient(40% 40% at 75% 60%, rgba(214,108,66,.14), transparent 65%);
+}
+#storyCanvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+.story-acts {
+  position: relative; z-index: 2; width: 100%;
+  max-width: var(--maxw); margin: 0 auto; padding: 0 24px 96px;
+}
+.story-act {
+  position: absolute; bottom: 96px; left: 24px; right: 24px; max-width: 520px;
+  opacity: 0; transform: translateY(26px); transition: opacity .5s ease, transform .5s ease;
+  pointer-events: none;
+}
+.story-act.active { opacity: 1; transform: none; }
+.story-act .sa-num {
+  font-size: 13px; font-weight: 800; letter-spacing: .3em; color: var(--teal-400);
+  display: block; margin-bottom: 12px;
+}
+.story-act h3 { color: #fff; font-size: clamp(26px, 4vw, 42px); margin-bottom: 12px; }
+.story-act p { color: #b6c9dd; font-size: 18px; }
+
+.story-hint {
+  position: absolute; z-index: 2; right: 40px; bottom: 40px;
+  display: flex; align-items: center; gap: 10px;
+  color: #7d97b0; font-size: 13px; font-weight: 600; letter-spacing: .06em;
+}
+.story-hint svg { width: 16px; height: 16px; animation: hint-bob 1.8s ease-in-out infinite; }
+@keyframes hint-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+
+/* Fallback when prefers-reduced-motion: show acts stacked, no canvas */
+.story-static .story-stage { height: auto; padding: 96px 0; align-items: stretch; }
+.story-static #storyCanvas, .story-static .story-hint { display: none; }
+.story-static .story-act { position: static; opacity: 1; transform: none; margin-bottom: 48px; }
+
+@media (max-width: 880px) {
+  .story-act { bottom: 72px; }
+  .story-hint { display: none; }
+}
 
 /* Trust bar --------------------------------------------------------------- */
 .trustbar { background: var(--bg-soft); border-bottom: 1px solid var(--border); padding: 34px 0; }

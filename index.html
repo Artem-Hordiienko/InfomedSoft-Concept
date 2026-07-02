@@ -56,6 +56,7 @@
 
   <!-- Hero -->
   <section class="hero" id="top">
+    <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
     <div class="container">
       <div class="hero-copy">
         <span class="hero-badge"><span class="dot"></span><span data-i18n="hero.badge">Od 2007 roku informatyzujemy medycynę</span></span>
@@ -69,8 +70,8 @@
           <a href="#offer" class="btn btn-light" data-i18n="hero.cta2">Poznaj system</a>
         </div>
         <div class="hero-stats">
-          <div class="stat"><b>17+</b><span data-i18n="hero.stat1">lat na rynku</span></div>
-          <div class="stat"><b>100+</b><span data-i18n="hero.stat2">placówek medycznych</span></div>
+          <div class="stat"><b data-count="17" data-suffix="+">17+</b><span data-i18n="hero.stat1">lat na rynku</span></div>
+          <div class="stat"><b data-count="100" data-suffix="+">100+</b><span data-i18n="hero.stat2">placówek medycznych</span></div>
           <div class="stat"><b>24/7</b><span data-i18n="hero.stat3">wsparcie techniczne</span></div>
         </div>
       </div>
@@ -111,6 +112,35 @@
           <span class="fi"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h10" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></span>
           <span data-i18n="ui.ezla">eZLA · e-Recepta</span>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cinematic scroll story: chaos → data → clarity -->
+  <section class="story" id="story" aria-label="Od chaosu do porządku">
+    <div class="story-stage">
+      <div class="story-glow" id="storyGlow"></div>
+      <canvas id="storyCanvas" aria-hidden="true"></canvas>
+      <div class="story-acts">
+        <div class="story-act active">
+          <span class="sa-num">01</span>
+          <h3 data-i18n="story.1.t">Papierowy chaos</h3>
+          <p data-i18n="story.1.d">Sterty formularzy, kartoteki, karteczki i dzwoniący telefon. Tak wygląda dzień bez systemu.</p>
+        </div>
+        <div class="story-act">
+          <span class="sa-num">02</span>
+          <h3 data-i18n="story.2.t">Cyfrowa transformacja</h3>
+          <p data-i18n="story.2.d">Dokumenty zamieniają się w strumienie danych. InterClinic porządkuje każdą informację.</p>
+        </div>
+        <div class="story-act">
+          <span class="sa-num">03</span>
+          <h3 data-i18n="story.3.t">Pełna kontrola</h3>
+          <p data-i18n="story.3.d">Przejrzysty pulpit: kalendarz, pacjenci, rozliczenia. Wszystko w jednym miejscu — spokojnie i na czas.</p>
+        </div>
+      </div>
+      <div class="story-hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M6 13l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span data-i18n="story.hint">Przewiń, aby zobaczyć transformację</span>
       </div>
     </div>
   </section>
@@ -249,10 +279,10 @@
   <!-- Stats band -->
   <section class="section stats-band">
     <div class="container">
-      <div class="sb reveal"><b>17+</b><span data-i18n="sb.1">lat doświadczenia</span></div>
-      <div class="sb reveal"><b>100+</b><span data-i18n="sb.2">wdrożeń w placówkach</span></div>
-      <div class="sb reveal"><b>98%</b><span data-i18n="sb.3">skutecznych rozliczeń NFZ</span></div>
-      <div class="sb reveal"><b>100%</b><span data-i18n="sb.4">e-dokumentacji</span></div>
+      <div class="sb reveal"><b data-count="17" data-suffix="+">17+</b><span data-i18n="sb.1">lat doświadczenia</span></div>
+      <div class="sb reveal"><b data-count="100" data-suffix="+">100+</b><span data-i18n="sb.2">wdrożeń w placówkach</span></div>
+      <div class="sb reveal"><b data-count="98" data-suffix="%">98%</b><span data-i18n="sb.3">skutecznych rozliczeń NFZ</span></div>
+      <div class="sb reveal"><b data-count="100" data-suffix="%">100%</b><span data-i18n="sb.4">e-dokumentacji</span></div>
     </div>
   </section>
 
@@ -421,7 +451,12 @@
     </div>
   </footer>
 
-  <script src="assets/js/i18n.js"></script>
-  <script src="assets/js/main.js"></script>
+  <script src="assets/vendor/three.min.js" defer></script>
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/fx.js" defer></script>
+  <script src="assets/js/story.js" defer></script>
 </body>
 </html>
